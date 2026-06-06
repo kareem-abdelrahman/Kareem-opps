@@ -54,13 +54,19 @@ Passionate about building Data Warehouses, Analytics Solutions, and Data-Driven 
 - SQLAlchemy
 
 ### Data Engineering
-- Airflow
-- DBT
-- API
+
 - ETL | ELT
 - Data Modeling
 - Data Schema
 - Data Warehousing
+
+## 🚀Currently Learning
+
+- AWS
+- Airflow
+- dbt
+- Java
+- Docker
 
 ---
 
@@ -130,7 +136,7 @@ https://github.com/Kareem-opps/BMW-Sales-Analytics-Classification
 📧 Email: kareemmohy000@gmail.com
 
 💼 LinkedIn:
-www.linkedin.com/in/kareem-abdelrhman-mohy
+https://www.linkedin.com/in/kareem-abdelrhman/
 
 🐙 GitHub:
 https://github.com/Kareem-opps
