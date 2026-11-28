@@ -1,146 +1,60 @@
-<h1 align="center">Hi 👋, I'm Kareem Abdelrhman</h1>
-
-<h3 align="center">
-AI Engineering Student | Aspiring Data Engineer & Data Analyst
-</h3>
-
-<p align="center">
-Passionate about building Data Warehouses, Analytics Solutions, and Data-Driven Applications.
-</p>
+<h1 align="center">Kareem Abdelrhman</h1>
+<h3 align="center">Data Engineer &amp; Product Builder</h3>
+<p align="center">Data Specialist at Konouz · Founder of Makhzoon · AI Engineering Student</p>
+<p align="center"><a href="https://kareem-opps.github.io/portfolio/"><strong>Professional Portfolio</strong></a> · <a href="https://www.linkedin.com/in/kareem-abdelrhman/">LinkedIn</a> · <a href="mailto:kareemmohy000@gmail.com">Email</a></p>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-🎓 Computer Science Student specializing in Artificial Intelligence Engineering at Arab Open University.
+I like turning business rules into code. At Makhzoon, that means checking stock before an order goes through. At Hassan Allam, it meant turning leave policies into an API.
 
-📊 Interested in:
-- Data Science and Machine Learning 
-- Data Engineering
-- Data Analytics
-- Business Intelligence
-- Data Warehousing
+I am a DataCamp-certified Data Engineer and a Computer Science student specializing in Artificial Intelligence Engineering through the Arab Open University and The Open University (UK) dual-degree programme.
 
-💡 Currently working on:
-- Data Engineering Projects
-- SQL & Database Systems
-- Analytics Dashboards
-- Software Systems
+## Experience
 
----
+- **Konouz** — Data Specialist
+- **Makhzoon** — Founder & Product Builder; subscription-based inventory business with an active merchant pilot
+- **Hassan Allam Holding** — Back-End Developer Intern, IT Department (September 2026)
+- **Huawei & Microsoft Student Clubs** — Technical Instructor
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### Programming Languages
+**Core toolkit:** Python · C# · SQL · Cloud · Power BI · Docker · Git
 
-- Python
-- SQL
-- HTML
+| Area | Capabilities |
+| --- | --- |
+| Data Engineering | ETL/ELT, dimensional modeling, data warehousing, data quality |
+| Backend | REST APIs, relational databases, object-oriented programming |
+| Analytics | Pandas, NumPy, Excel, Power BI, Power Query |
+| Platforms & tools | Snowflake, PostgreSQL, SQLAlchemy, ASP.NET Core |
 
-### Data Analytics
+## Products
 
-- Pandas
-- NumPy
-- Matplotlib
-- Excel
-- Power Query
-- Power Pivot
-- Power BI
+- **[Makhzoon](https://github.com/Kareem-opps/Makhzoon-Retail-Inventory-Management-System)** — Subscription-based inventory management business for retailers, currently in an active merchant pilot.
+- **AI-Powered Crop Disease Detection** — AgriTech product and approved graduation project in development, focused on plant-image classification and crop-health monitoring.
 
-### Databases
+## Selected Projects
 
-- PostgreSQL
-- Snowflake
-- SQLAlchemy
+| Project | Focus |
+| --- | --- |
+| [E-Commerce Data Warehouse](https://github.com/Kareem-opps/ecommerce-data-warehouse-snowflake-powerbi) | Snowflake, star schema, SQL reporting and Power BI |
+| [Attendance & Leave Management API](https://github.com/Kareem-opps/HassanAllam-Attendance-Leave-Management) | C#, ASP.NET Core, role-based permissions and approval workflows |
+| [BMW Group Sales Analytics](https://github.com/Kareem-opps/BMW-Sales-Analytics-Classification) | Excel, Power Query, Python and classification |
 
-### Data Engineering
+**Open source:** [synthpop-py contribution](https://github.com/duonl/synthpop-py/pull/315) — Python warning fix and tests.
 
-- ETL | ELT
-- Data Modeling
-- Data Schema
-- Data Warehousing
+## Certifications & Learning
 
-## 🚀Currently Learning
+- DataCamp — Data Engineer and Associate Data Engineer certifications
+- DataCamp — Data Engineer in Python, Associate Data Engineer in SQL and Snowflake tracks
+- University of Michigan — Python for Everybody
+- NVIDIA — Building LLM Applications with Prompt Engineering
 
-- AWS
-- Airflow
-- dbt
-- Java
-- Docker
+**Currently studying:** IBM Data Engineering, IBM Data Warehouse Engineering, AWS Cloud Practitioner fundamentals and academic NLP.
 
----
+**Training:** ITI, NVIDIA, AMIT, Huawei and Microsoft student programmes.
 
-## 📌 Featured Projects
+## Connect
 
-### 🏪 E-Commerce Data Warehouse
-
-End-to-end Data Warehouse project using Snowflake, SQL, and Power BI.
-
-Key Features:
-
-- RAW → STAGING → ANALYTICS Architecture
-- Star Schema Design
-- Fact & Dimension Tables
-- Business KPI Reporting
-- Interactive Power BI Dashboard
-
-🔗 Repository:
-https://github.com/Kareem-opps/ecommerce-data-warehouse-snowflake-powerbi
-
----
-
-### 📦 Retail Inventory Management System
-
-Python-based inventory management system using PostgreSQL and SQLAlchemy.
-
-Key Features:
-
-- Product Management
-- Inventory Tracking
-- Order Processing
-- Database Integration
-- OOP Architecture
-
-🔗 Repository:
-https://github.com/Kareem-opps/Retail-Inventory-Management-System
-
----
-
-### 🚗 BMW Sales Analytics & Classification
-
-Analytics and Machine Learning project using Excel, Power Query, Power Pivot, and Python.
-
-Key Features:
-
-- Data Cleaning
-- Sales Analytics
-- Dashboard Design
-- Classification Modeling
-
-🔗 Repository:
-https://github.com/Kareem-opps/BMW-Sales-Analytics-Classification
-
----
-
-## 📜 Training & Programs
-
-- ITI Training
-- NVIDIA AI Training
-- Huawei Student Developers Program
-- Microsoft Student Training
-
----
-
-## 📫 Connect With Me
-
-📧 Email: kareemmohy000@gmail.com
-
-💼 LinkedIn:
-https://www.linkedin.com/in/kareem-abdelrhman/
-
-🐙 GitHub:
-https://github.com/Kareem-opps
-
----
-
-⭐ Always learning, building, and improving.
+[Professional Portfolio](https://kareem-opps.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/kareem-abdelrhman/) · [Email](mailto:kareemmohy000@gmail.com)
